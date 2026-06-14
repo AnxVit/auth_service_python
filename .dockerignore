@@ -1,0 +1,10 @@
+.git
+.gitignore
+__pycache__
+.venv
+venv
+*.db
+*.sqlite
+README.md
+Dockerfile
+.dockerignore
